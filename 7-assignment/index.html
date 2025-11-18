@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 7</title>
+    <link href="./styles.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <main>
+        <div class="first-task">
+            <h1>Hello, World!</h1>
+            <h3 class="lorem-heading">Lorem ipsum</h3>
+            <p id="lorem-ipsum-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+                Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris 
+                nisi ut aliquip ex ea commodo consequat. 
+            </p>
+            <button type="button" class="btn btn-primary btn-change">Click to change the Text</button>
+            <button type="button" class="btn btn-secondary btn-original">Click to get Original text</button>
+        </div>
+
+        <div class="second-task">
+            <div class="buttons">
+                <button type="button" class="btn btn-outline-dark btn-hide m-2">Hide</button>
+                <button type="button" class="btn btn-outline-success btn-show m-2">Show</button>
+                <button type="button" class="btn btn-outline-primary btn-toggle m-2">Toggle</button>
+            </div>
+            <div class="paragraph">
+                <p>
+                At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium 
+                voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati 
+                cupiditate non provident, similique sunt in culpa qui officia deserunt mollitia animi, 
+                id est laborum et dolorum fuga. Et harum quidem rerum facilis est et expedita distinctio.Nam 
+                libero tempore, cum soluta nobis est eligendi optio cumque nihil impedit quo minus id quod 
+                maxime placeat facere possimus, omnis voluptas assumenda est, omnis dolor repellendus. 
+                Temporibus autem quibusdam et aut officiis debitis aut rerum necessitatibus saepe eveniet 
+                ut et voluptates repudiandae sint et molestiae non recusandae.
+                </p>
+            </div>
+        </div>
+
+        <div class="row g-3 third-fourth-task">
+            <div class=" col-md-4 third-task">
+                <div class="buttons">
+                    <button type="button" class="btn btn-outline-light btn-fOut m-2">Fade Out</button>
+                    <button type="button" class="btn btn-outline-light btn-fIn m-2">Fade In</button>
+                    <button type="button" class="btn btn-outline-light btn-fToggle m-2">Fade Toggle</button>
+                </div>
+                <img src="./images/cat.png">
+            </div>
+
+            <div class="col-md-7 row fourth-task m-3">
+                <div class="col-12 text-center" style="color: white;">
+                    <h2>Collapsible Panel</h2>
+                </div>
+                <div class="col-3 buttons">
+                    <div class="collaps-btnDown">
+                        <button type="button" class=" btn btn-outline-light btn-collaps m-2">Slide Down</button>
+                    </div>
+                    <div class="collaps-btnUp">
+                        <button type="button" class=" btn btn-outline-light btn-collaps m-2">Slide Up</button>
+                    </div>
+                    
+                    <div class="collaps-btnToggle">
+                        <button type="button" class=" btn btn-outline-light btn-collaps m-2">Slide Toggle</button>
+                    </div>
+                </div>
+                
+                
+                  
+                    <div class="collaps-content col-7">
+                        <h3 class="collaps-heading">I looooove Cats ^-^</h3>
+                        <p class="collaps-text">meow meow meow meow meow meow meow meow meow meow meow meow meow meow meow meow meow 
+                            meow meow meow meow meow meow meow meow meow meow meow meow meow meow meow meow meow meow meow 
+                            meow meow meow meow meow meow 
+                        </p>
+                    </div>
+                
+            </div>
+            
+            
+            
+        </div><hr>
+        <button type="button" class="btn btn-outline-primary" onclick="window.location.href='dom-page.html' " style="margin: 20px;">Go to "DOM and Animations" page</button>
+        <button type="button" class="btn btn-outline-primary" onclick="window.location.href='gallery.html' " style="margin: 20px;">Go to "Mini Project" page</button>
+    </main>
+
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>

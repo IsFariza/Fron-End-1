@@ -1,0 +1,125 @@
+<!--step 0-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My First Webpage</title>
+    <style>
+        table, td, th{
+            border: 1px solid black;
+        }
+    </style>
+</head>
+<body>
+    <!--step 1-->
+    <h1>Hello, my name is Fariza!</h1>
+    <h2>My group is SE-2436</h2>
+    <h3>About Me</h3>
+    <!--I put photo here to make it more logical (photo after name)-->
+    <img src="./my-photo.jpg" width="200px" height="270px">
+    <p>I enjoy writing codes, and also I'm interested in Web Development. <br>
+        And actually, I'm the teacher of Web Development course in SCP Volunteering School in our University!
+    </p>
+    <!--step 2-->
+    <h4>My hobbies:</h4>
+    <ol>
+        <li>Reading scientific books about Astronomy</li>
+        <li>Going for a walk with headphones</li>
+        <li>Scrapbooking</li>
+        <li>Programming</li>
+        <li>Web Development</li>
+    </ol>
+
+    <!--step 3-->
+    <hr>
+    <h4>My Favorite Websites: </h4>
+    <ul>
+        <li><a href="https://ru.pinterest.com/">Pinterest</a></li>
+        <li><a href="https://www.geeksforgeeks.org/">GeekForGeeks</a></li>
+        <li><a href="https://www.gismeteo.kz/weather-astana-5164/">Weather</a></li>
+    </ul>
+    
+    <!--step 4-->
+    <button>Click Me!</button>
+    <hr>
+    <!--step 5-->
+    <table>
+        <tr>
+            <th>Subject</th>
+            <th>Day</th>
+            <th>Time</th>   
+        </tr>
+        <tr>
+            <td>Software Design Patterns</td>
+            <td>Monday, Wednesday</td>
+            <td>14:00-18:00</td>
+        </tr>
+        <tr>
+            <td>Web Technologies</td>
+            <td>Wednesday, Friday</td>
+            <td>14:00-15:00</td>
+        </tr>
+        <tr>
+            <td>Design of Algorithms</td>
+            <td>Monaday, Tuesday</td>
+            <td>18:00-20:00</td>
+        </tr>
+    </table>
+
+    <br>
+    <!--step 6 Optional Challenge-->
+    <table>
+        <tr>
+            <th width="100px">Menu</th>
+            <th width="400px">Main content</th>
+        </tr>
+       
+        <tr>
+            <td height="100px">
+                <ul>
+                    <li>Option 1</li>
+                    <li>Option 2</li>
+                    <li>Option 3</li>
+                    <li>Option 4</li>
+                </ul>
+                
+            </td>
+            <td height="100px">
+                <p>
+                    "Lorem ipsum dolor sit amet, consectetur adipiscing elit, 
+                    sed do eiusmod tempor incididunt ut labore et dolore magna 
+                    aliqua. Ut enim ad minim veniam, quis nostrud exercitation 
+                    ullamco laboris nisi ut aliquip ex ea commodo consequat."
+                </p>
+            </td>
+        </tr>
+    </table>
+
+    <!--step 7-->
+    <h4>My Mood Today:</h4>
+    <p>
+        My favourite season autumn came&#127810;, so i enjoy every day&#128525; <br>
+        I feel very productive today and ready to learn more!&#128200;
+    </p>
+    <hr>
+
+    <!--step 8-->
+    <form>
+        <!--'for' and 'id' are used here to connect label with corrsponding input
+            that's why label must have same value in 'for' as the value in 'id' in input-->
+        <label for="name">Name:</label> 
+        <input type="text" id="name"> <br>
+        <label for="email">Email: </label>
+        <input type="email" id="email"> <br>
+        <label for="favColor">Favorite Color:</label>
+        <input type="color" id="favColor"> <br>
+        <!--for example
+            when user clicks on text "Name" (that is label with for="name")
+            the corresponding input filed with id="name" activates and waits for user's input-->
+
+        <input type="submit">
+    </form>
+</body>
+</html>
+
+

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boostrstap forms</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="./styles.css" rel="stylesheet" >
+</head>
+<body>
+    <div>
+        <form class="row g-2 form">
+            <div class="col-md-4 ">
+                <label for="validationDefaul01" class="form-label">First name</label>
+                <input type="text" class="form-control is-valid" id="validationDefault01" required>
+                <div class="valid-feedback">
+                    Looks good!
+                </div>
+            </div>
+            <div class="col-md-4">
+                <label for="validationDefault02" class="form-label">Last name</label>
+                <input type="text" class="form-control is-valid" id="validationDefault02" required>
+                <div class="valid-feedback">
+                    Looks good!
+                </div>
+            </div>
+            <div class="col-md-4">
+                <label for="validationDefault03" class="form-label">IIN</label>
+                <input type="text" class="form-control is-invalid" id="validationDefault03" required  maxlength="12" minlength="12">
+                <div id="validationServerUsernameFeedback" class="invalid-feedback">
+                    Please provide a valid IIN.
+                </div>
+            </div>
+            
+            <div class="col-md-6">
+                <label for="validationDefaultEmail" class="form-label">Email</label>
+                <input type="email" class="form-control is-invalid" id="validationDefaultEmail" required placeholder="name@gmail.com">
+                <div id="validationServerUsernameFeedback" class="invalid-feedback">
+                    Please provide a valid Email.
+                </div>
+            </div>
+            <div class="col-md-6">
+                <label for="validationDefault03" class="form-label">Birthplace</label>
+                <input type="text" class="form-control" id="validationDefault03" required placeholder="Astana, Kazakhstan">
+            </div>
+            
+            <div class="col-12">
+                <button class="btn btn-primary" type="submit">Submit form</button>
+            </div>
+        </form>
+    </div>
+
+    <br><br><hr><br><br>
+    <div class="col-12">
+        <button type="button" class="btn btn-light"><a href="./index.html">Simple Form Page</button>
+        <button type="button" class="btn btn-light"><a href="./registration-form.html"> Registration Form Page</button>
+    </div>
+    
+</body>
+</html>

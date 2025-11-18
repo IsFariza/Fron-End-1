@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation and Animations</title>
+    <link href="./styles.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+</head>
+<body>
+    <main>
+        <div class="cart">
+            <div class="cart-main">
+                <h2>Add First / Add Last / Remove Last Item</h2>
+                <div class="list-inner">
+                    <div class="itemsBtns">
+                        <button type="button" class="btn btn-outline-success m-2" id="addFirstItem">Add First Item (prepend)</button>
+                        <button type="button" class="btn btn-outline-success m-2" id="addItem">Add Item (append)</button>
+                        <button type="button" class="btn btn-outline-success m-2" id="removeItem">Remove Last Item</button>
+                    </div>
+                    <ul id="cart-list">
+
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="modify-attributes">
+            <div class="sixth-task">
+                <h2>Choose you browser</h2>
+                <div id="google">
+                    <img src="./images/Google.png" id="google-img">
+                    <a href="https://www.google.com/" id="google-link">Go to Google</a>
+                    <div>
+                        <button type="button" class="btn btn-outline-danger m-2" id="changeBrowserYandex">Switch to Yandex</button>
+                    <button type="button" class="btn btn-outline-primary m-2" id="changeBrowserGoogle">Switch to Google</button>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+
+        <form class="row">
+            <div class="col-12">
+                <h2> Form with input tracking </h2>
+            </div>
+            <div class="col-3 m-3">
+                <label for="name" class="form-label">Name</label>
+                <input type="text" class="form-control" id="name">
+                <div id="nameTrack" class="form-text"></div>
+            </div>
+            <div class="col-3 m-3">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email">
+                <div id="emailTrack" class="form-text"></div>
+            </div>
+        </form>
+
+
+        <div class="animation-container">
+            <div class="animation-btns">
+                <button type="button" class="btn btn-light m-2" id="btnMoveAndIncrease">Increase and move the div</button>
+                <button type="button" class="btn btn-light m-2" id="btnMoveInCircle">Move the div in a circle</button>
+                <button type="button" class="btn btn-light m-2" id="btnDecreaseMoveChangeOpacity">Change opacity, size and move the div</button>
+                <button type="button" class="btn btn-light m-2" id="btnReset">Return to original</button>
+            </div>
+            
+            <div id="animated-div">
+                
+            </div>
+        </div>
+    </main>
+    <button type="button" class="btn btn-outline-primary" onclick="window.location.href='index.html' " style="margin: 20px;">Go to First page</button>
+    <button type="button" class="btn btn-outline-primary" onclick="window.location.href='gallery.html' " style="margin: 20px;">Go to "Mini project" page</button>
+    
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="./dom-page-script.js"></script>
+</body>
+</html>

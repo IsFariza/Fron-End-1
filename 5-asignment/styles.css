@@ -1,0 +1,41 @@
+.form{
+    margin: 10px;
+    padding: 10px;
+    border:2px solid lightgray;
+    border-radius: 10px;
+    width: 50%;
+    
+    background-color: antiquewhite;
+    
+}
+.form-item{
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+    width: 70%;
+}
+
+.simple-contact-form{
+    background-color: lightcyan;
+}
+
+
+.form-item button{
+    width: fit-content;
+}
+
+.validation-form{
+    margin-top: 40px;
+}
+.registration-form{
+    margin: 50px;
+    padding: 20px;
+    border:2px solid lightgray;
+    border-radius: 10px;    
+    background-color: rgb(215, 222, 250);
+}
+.registration{
+    display: flex;
+    justify-content: center;
+}
+

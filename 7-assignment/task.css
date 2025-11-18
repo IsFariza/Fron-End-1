@@ -1,0 +1,6 @@
+#progress-div{
+    background-color: greenyellow;
+    width: 0%;
+    border:2px solid black;
+    height: 100px;
+}
